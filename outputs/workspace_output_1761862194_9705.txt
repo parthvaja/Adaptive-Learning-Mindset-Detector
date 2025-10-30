@@ -1,0 +1,55 @@
+2025-10-30 22:09:54,608 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-10-30 22:09:54,608 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("student")
+2025-10-30 22:09:54,608 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine PRAGMA temp.table_info("student")
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("surveyresponse")
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine PRAGMA temp.table_info("surveyresponse")
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("teachernote")
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine PRAGMA temp.table_info("teachernote")
+2025-10-30 22:09:54,609 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:09:54,610 INFO sqlalchemy.engine.Engine 
+CREATE TABLE student (
+	name VARCHAR NOT NULL, 
+	age INTEGER NOT NULL, 
+	class_name VARCHAR NOT NULL, 
+	gender VARCHAR, 
+	id INTEGER NOT NULL, 
+	created_at DATETIME NOT NULL, 
+	updated_at DATETIME NOT NULL, 
+	PRIMARY KEY (id)
+)
+
+
+2025-10-30 22:09:54,610 INFO sqlalchemy.engine.Engine [no key 0.00004s] ()
+2025-10-30 22:09:54,613 INFO sqlalchemy.engine.Engine 
+CREATE TABLE surveyresponse (
+	student_id INTEGER NOT NULL, 
+	score INTEGER NOT NULL, 
+	mindset_type VARCHAR NOT NULL, 
+	feedback VARCHAR NOT NULL, 
+	id INTEGER NOT NULL, 
+	timestamp DATETIME NOT NULL, 
+	PRIMARY KEY (id)
+)
+
+
+2025-10-30 22:09:54,614 INFO sqlalchemy.engine.Engine [no key 0.00008s] ()
+2025-10-30 22:09:54,615 INFO sqlalchemy.engine.Engine 
+CREATE TABLE teachernote (
+	student_id INTEGER NOT NULL, 
+	note_text VARCHAR NOT NULL, 
+	analyzed_score INTEGER, 
+	suggestion VARCHAR, 
+	id INTEGER NOT NULL, 
+	date DATETIME NOT NULL, 
+	PRIMARY KEY (id)
+)
+
+
+2025-10-30 22:09:54,615 INFO sqlalchemy.engine.Engine [no key 0.00005s] ()
+2025-10-30 22:09:54,618 INFO sqlalchemy.engine.Engine COMMIT
+Database initialized successfully

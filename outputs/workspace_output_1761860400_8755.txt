@@ -1,0 +1,7 @@
+npm warn exec The following package was not found and will be installed: create-vite@8.0.2
+
+> npx
+> "create-vite" . --template react
+
+└  Operation cancelled
+

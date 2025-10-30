@@ -1,0 +1,21 @@
+/workspace/backend/main.py:27: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Will watch for changes in these directories: ['/workspace/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [3151] using StatReload
+INFO:     Started server process [3159]
+INFO:     Waiting for application startup.
+2025-10-30 22:10:04,514 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2025-10-30 22:10:04,514 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("student")
+2025-10-30 22:10:04,514 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:10:04,515 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("surveyresponse")
+2025-10-30 22:10:04,515 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:10:04,515 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("teachernote")
+2025-10-30 22:10:04,515 INFO sqlalchemy.engine.Engine [raw sql] ()
+2025-10-30 22:10:04,515 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     Application startup complete.

@@ -1,0 +1,56 @@
+{
+  "students": [
+    {
+      "name": "Alex Johnson",
+      "age": 14,
+      "class_name": "8th Grade",
+      "gender": "Male"
+    },
+    {
+      "name": "Maria Garcia",
+      "age": 13,
+      "class_name": "7th Grade",
+      "gender": "Female"
+    },
+    {
+      "name": "Sam Wilson",
+      "age": 15,
+      "class_name": "9th Grade",
+      "gender": "Non-binary"
+    }
+  ],
+  "survey_responses": [
+    {
+      "student_id": 1,
+      "score": 75,
+      "mindset_type": "Growth",
+      "feedback": "This student demonstrates a strong growth mindset. They embrace challenges and view effort as a path to mastery."
+    },
+    {
+      "student_id": 1,
+      "score": 68,
+      "mindset_type": "Mixed",
+      "feedback": "This student shows a mixed mindset. They have some growth-oriented thinking but may sometimes avoid challenges."
+    },
+    {
+      "student_id": 2,
+      "score": 42,
+      "mindset_type": "Fixed",
+      "feedback": "This student tends toward a fixed mindset. They may avoid challenges and give up easily when facing difficulties."
+    }
+  ],
+  "teacher_notes": [
+    {
+      "student_id": 1,
+      "note_text": "Alex shows great persistence when facing difficult problems. He asks thoughtful questions and seeks feedback to improve.",
+      "analyzed_score": 82,
+      "suggestion": "Encourage this student to continue embracing challenges and learning from mistakes."
+    },
+    {
+      "student_id": 2,
+      "note_text": "Maria seems hesitant to participate in class discussions. She often says she's not good at the subject.",
+      "analyzed_score": 35,
+      "suggestion": "Use mastery-based feedback to improve motivation and resilience."
+    }
+  ]
+}

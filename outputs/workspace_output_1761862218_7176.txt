@@ -1,0 +1,9 @@
+
+> adaptive-learning-mindset-detector@0.1.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 169 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://172.16.0.9:3000/

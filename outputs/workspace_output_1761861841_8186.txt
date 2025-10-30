@@ -1,0 +1,2 @@
+All required files are present!
+Project structure test passed!

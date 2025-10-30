@@ -1,0 +1,39 @@
+Setting up Adaptive Learning Mindset Detector...
+Setting up backend...
+Collecting fastapi==0.104.1 (from -r requirements.txt (line 2))
+  Downloading fastapi-0.104.1-py3-none-any.whl.metadata (24 kB)
+Collecting uvicorn==0.24.0 (from -r requirements.txt (line 3))
+  Downloading uvicorn-0.24.0-py3-none-any.whl.metadata (6.4 kB)
+Collecting sqlmodel==0.0.14 (from -r requirements.txt (line 4))
+  Downloading sqlmodel-0.0.14-py3-none-any.whl.metadata (9.8 kB)
+Collecting sqlalchemy==2.0.23 (from -r requirements.txt (line 5))
+  Downloading SQLAlchemy-2.0.23-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.6 kB)
+ERROR: Could not find a version that satisfies the requirement sqlite3 (from versions: none)
+ERROR: No matching distribution found for sqlite3
+
+[notice] A new release of pip is available: 24.0 -> 25.3
+[notice] To update, run: pip install --upgrade pip
+Traceback (most recent call last):
+  File "/workspace/backend/init_db.py", line 1, in <module>
+    from database import create_db_and_tables
+  File "/workspace/backend/database.py", line 1, in <module>
+    from sqlmodel import SQLModel, create_engine, Session
+ModuleNotFoundError: No module named 'sqlmodel'
+Setting up frontend...
+
+added 1 package, and audited 331 packages in 661ms
+
+113 packages are looking for funding
+  run `npm fund` for details
+
+2 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+Setup complete!
+
+To run the application:
+1. Start the backend: cd backend && source venv/bin/activate && python main.py
+2. Start the frontend: cd frontend && npm run dev

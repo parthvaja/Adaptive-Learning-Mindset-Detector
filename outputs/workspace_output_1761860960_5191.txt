@@ -1,0 +1,2 @@
+npm error could not determine executable to run
+npm error A complete log of this run can be found in: /root/.npm/_logs/2025-10-30T21_49_20_764Z-debug-0.log
